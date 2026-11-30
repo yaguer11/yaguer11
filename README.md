@@ -39,9 +39,15 @@ Soy **Analista Universitario en Sistemas** y estoy terminando **Ingeniería en S
 </p>
 
 <p align="center">
-  <a href="https://github.com/yaguer11/gestion-residuos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-residuos-dark.svg"><img src="assets/card-residuos-light.svg" alt="Gestión de residuos" width="49%"></picture></a>
-  <a href="https://github.com/yaguer11/gestion-residuos"><img src="assets/capturas/residuos-carrusel.svg" alt="Gestión de residuos: escena 3D y alertas" width="49%"></a>
+  <a href="https://limpieza-vm.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-residuos-v2-dark.svg"><img src="assets/card-residuos-v2-light.svg" alt="Gestión de residuos: demo 3D y app Limpieza de calles · Villa Mercedes" width="49%"></picture></a>
+  <a href="https://yaguer11.github.io/gestion-residuos/"><img src="assets/capturas/residuos-app-carrusel.svg" alt="De la demo 3D a la app real: escena 3D, buscador de barrios, Mi barrio y vista Por día" width="49%"></a>
 </p>
+
+<p align="center">
+  <a href="https://yaguer11.github.io/gestion-residuos/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-demo-dark.svg"><img src="assets/btn-demo-light.svg" alt="Ver demo 3D" width="200"></picture></a>
+  <a href="https://limpieza-vm.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-app-dark.svg"><img src="assets/btn-app-light.svg" alt="Ver app Limpieza de calles · Villa Mercedes" width="200"></picture></a>
+</p>
+<p align="center"><sub>La demo 3D muestra la idea; <a href="https://limpieza-vm.netlify.app"><b>Limpieza de calles · Villa Mercedes</b></a> es la app real: PWA con avisos push para saber cuándo limpian tu calle.</sub></p>
 
 <p align="center">
   <a href="https://github.com/yaguer11?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mas-v2-dark.svg"><img src="assets/card-mas-v2-light.svg" alt="Más proyectos" width="49%"></picture></a>

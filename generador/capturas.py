@@ -39,17 +39,17 @@ RESIDUOS_DEMO = [("residuos-1-escena.png", "Demo 3D: vecinos reciben la alerta e
 RESIDUOS_DEMO_ETIQUETA = "La idea · Demo 3D"
 RESIDUOS_APP = [  # (fuente, número, título, 2 líneas, texto alternativo)
     ("limpieza-1-inicio.jpg", "01", "Buscá tu barrio",
-     ["Elegís tu barrio una vez y queda", "guardado solo en tu teléfono."],
+     ["Elegís tu barrio y sector una vez", "y queda guardado en tu teléfono."],
      "Inicio: buscador de barrios de Villa Mercedes"),
     ("limpieza-2-mi-barrio.jpg", "02", "Mi barrio",
-     ["Próxima limpieza, horario y", "los días de la semana."],
-     "Mi barrio: próxima limpieza, horario y días de la semana"),
+     ["Próximo barrido o recolección,", "horario y días de la semana."],
+     "Mi barrio: próximo barrido, recolección y semana"),
     ("limpieza-3-por-dia.jpg", "03", "Por día",
-     ["Los barrios que se limpian", "cada día, con su horario."],
-     "Vista Por día: barrios que se limpian cada día con su horario"),
+     ["Horarios de barrido y recolección", "ordenados por hora para cada día."],
+     "Vista Por día: horarios de barrido y recolección por día"),
 ]
-RESIDUOS_APP_ETIQUETA = "App real · Limpieza de calles"
-RESIDUOS_APP_PIE = "Aviso push a las 20 h del día anterior · Funciona sin conexión"
+RESIDUOS_APP_ETIQUETA = "App real · Barrido y Recolección VM"
+RESIDUOS_APP_PIE = "Avisos push gratis por barrio · Funciona sin conexión"
 NAVY, YELLOW, CREAM = "#13233C", "#FDB813", "#FFF1C7"
 
 TEMA = {

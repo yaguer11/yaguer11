@@ -91,10 +91,10 @@ TARJETAS = [
 
 # Tarjeta con dos botones (cada botón es una imagen aparte con su propio link en el README)
 TARJETA_CON_BOTONES = dict(
-    archivo="residuos", icono="leaf", titulo="Gestión de residuos", subtitulo="Proyecto propio",
-    descripcion=["Demo 3D de alertas vecinales, que te lleva a la",
-                 "aplicación PWA que avisa qué día y a qué horario",
-                 "limpian las calles de tu barrio."],
+    archivo="residuos", icono="leaf", titulo="Barrido y Recolección VM", subtitulo="Proyecto propio",
+    descripcion=["Demo 3D de alertas vecinales que llevó a la PWA",
+                 "real de Villa Mercedes: horarios de barrido y",
+                 "recolección por barrio, con avisos push gratis."],
     tecnologias=["Three.js", "PWA", "Firebase Cloud Messaging", "Netlify Functions"],
     estados=["app", "demo"],
     botones=[("demo", "cube", "Ver demo 3D"), ("app", "phone", "Ver app")],

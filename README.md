@@ -9,38 +9,38 @@ Soy **Analista Universitario en Sistemas** y estoy terminando **Ingeniería en S
 </p>
 
 <p>
-<a href="https://simplebuy.com.ar"><img src="assets/capturas/simplebuy-carrusel.v1.svg" alt="SimpleBuy: portada, pedidos y diseño de la tienda" width="47%" align="right"></a>
-<a href="https://simplebuy.com.ar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-simplebuy-dark.v1.svg"><img src="assets/card-simplebuy-light.v1.svg" alt="SimpleBuy" width="47%" align="top"></picture></a>
+<a href="https://simplebuy.com.ar"><img src="assets/capturas/simplebuy-carrusel.v2.svg" alt="SimpleBuy: portada, pedidos y diseño de la tienda" width="47%" align="right"></a>
+<a href="https://simplebuy.com.ar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-simplebuy-dark.v2.svg"><img src="assets/card-simplebuy-light.v2.svg" alt="SimpleBuy" width="47%" align="top"></picture></a>
 </p>
 
 <p>
 <img src="assets/capturas/club-inicio.v1.png" alt="Club Judicial: página de inicio" width="47%" align="right">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-club-dark.v1.svg"><img src="assets/card-club-light.v1.svg" alt="Club Judicial" width="47%" align="top"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-club-dark.v2.svg"><img src="assets/card-club-light.v2.svg" alt="Club Judicial" width="47%" align="top"></picture>
 </p>
 
 <p>
-<img src="assets/capturas/mamde-carrusel.v1.svg" alt="MAMDE: elegir agente e ingreso" width="47%" align="right">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mamde-dark.v1.svg"><img src="assets/card-mamde-light.v1.svg" alt="MAMDE · Agentes de IA" width="47%" align="top"></picture>
+<img src="assets/capturas/mamde-carrusel.v2.svg" alt="MAMDE: elegir agente e ingreso" width="47%" align="right">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mamde-dark.v2.svg"><img src="assets/card-mamde-light.v2.svg" alt="MAMDE · Agentes de IA" width="47%" align="top"></picture>
 </p>
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/capturas/unvimecode-carrusel-dark.v1.svg"><img src="assets/capturas/unvimecode-carrusel-light.v1.svg" alt="UNViMe Code: portada, IDE y cursos" width="47%" align="right"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-unvimecode-dark.v1.svg"><img src="assets/card-unvimecode-light.v1.svg" alt="UNViMe Code" width="47%" align="top"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/capturas/unvimecode-carrusel-dark.v2.svg"><img src="assets/capturas/unvimecode-carrusel-light.v2.svg" alt="UNViMe Code: portada, IDE y cursos" width="47%" align="right"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-unvimecode-dark.v2.svg"><img src="assets/card-unvimecode-light.v2.svg" alt="UNViMe Code" width="47%" align="top"></picture>
 </p>
 
 <p>
 <img src="assets/capturas/asistencia-composicion.v1.png" alt="Asistencia facial: pantalla principal, carga y cámara" width="47%" align="right">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-asistencia-dark.v1.svg"><img src="assets/card-asistencia-light.v1.svg" alt="Asistencia facial" width="47%" align="top"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-asistencia-dark.v2.svg"><img src="assets/card-asistencia-light.v2.svg" alt="Asistencia facial" width="47%" align="top"></picture>
 </p>
 
 <p>
 <a href="https://mi-economia-chi.vercel.app"><img src="assets/capturas/mieconomia-resumen.v1.png" alt="Mi Economía: resumen del mes" width="47%" align="right"></a>
-<a href="https://mi-economia-chi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mieconomia-dark.v1.svg"><img src="assets/card-mieconomia-light.v1.svg" alt="Mi Economía" width="47%" align="top"></picture></a>
+<a href="https://mi-economia-chi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mieconomia-dark.v2.svg"><img src="assets/card-mieconomia-light.v2.svg" alt="Mi Economía" width="47%" align="top"></picture></a>
 </p>
 
 <p>
-<a href="https://yaguer11.github.io/gestion-residuos/"><img align="right" src="assets/capturas/residuos-app-carrusel.v1.svg" alt="De la demo 3D a la app real: escena 3D, buscador de barrios, Mi barrio y vista Por día" width="47%"></a>
-<a href="https://limpieza-vm.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-residuos-v3-dark.svg"><img src="assets/card-residuos-v3-light.svg" alt="Gestión de residuos: demo 3D de alertas vecinales que lleva a la app PWA Limpieza de calles · Villa Mercedes" width="47%" align="top"></picture></a><br><a href="https://yaguer11.github.io/gestion-residuos/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-residuos-demo-dark.v1.svg"><img src="assets/card-residuos-demo-light.v1.svg" alt="Ver demo 3D" width="23.5%" align="top"></picture></a><a href="https://limpieza-vm.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-residuos-app-dark.v1.svg"><img src="assets/card-residuos-app-light.v1.svg" alt="Ver app" width="23.5%" align="top"></picture></a>
+<a href="https://yaguer11.github.io/gestion-residuos/"><img align="right" src="assets/capturas/residuos-app-carrusel.v2.svg" alt="De la demo 3D a la app real: escena 3D, buscador de barrios, Mi barrio (barrido y recolección) y vista Por día" width="47%"></a>
+<a href="https://limpieza-vm.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-residuos-dark.v1.svg"><img src="assets/card-residuos-light.v1.svg" alt="Barrido y Recolección VM: demo 3D de alertas vecinales que lleva a la app PWA de barrido y recolección por barrio en Villa Mercedes" width="47%" align="top"></picture></a><br><a href="https://yaguer11.github.io/gestion-residuos/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-residuos-demo-dark.v2.svg"><img src="assets/card-residuos-demo-light.v2.svg" alt="Ver demo 3D" width="23.5%" align="top"></picture></a><a href="https://limpieza-vm.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-residuos-app-dark.v2.svg"><img src="assets/card-residuos-app-light.v2.svg" alt="Ver app" width="23.5%" align="top"></picture></a>
 </p>
 
 <p align="center">
@@ -52,7 +52,7 @@ Soy **Analista Universitario en Sistemas** y estoy terminando **Ingeniería en S
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-dark.v1.svg"><img src="assets/tech-light.v1.svg" alt="Tecnologías: C y Java (las enseño), JavaScript, TypeScript, Python, HTML y CSS, React, Next.js, Material UI, Tailwind CSS, Three.js, Node.js, Express, FastAPI, Prisma, tRPC, MySQL, PostgreSQL, MongoDB, Supabase, LangGraph, LLM locales, RAG, Pandas, scikit-learn, OpenCV, DeepFace, Git, GitHub, Docker, AWS, GitHub Actions, Playwright y Jest" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-dark.v2.svg"><img src="assets/tech-light.v2.svg" alt="Tecnologías: C y Java (las enseño), JavaScript, TypeScript, Python, HTML y CSS, React, Next.js, Material UI, Tailwind CSS, Three.js, Node.js, Express, FastAPI, Prisma, tRPC, MySQL, PostgreSQL, MongoDB, Supabase, LangGraph, LLM locales, RAG, Pandas, scikit-learn, OpenCV, DeepFace, Git, GitHub, Docker, AWS, GitHub Actions, Playwright y Jest" width="100%"></picture>
 </p>
 
 <p align="center">

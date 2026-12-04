@@ -34,9 +34,9 @@ CARRUSELES = [  # (salida, [fuentes], tema, texto alternativo)
 ]
 
 # Carrusel de Gestión de residuos: primero la demo 3D, después la app en el celular
-RESIDUOS_DEMO = [("residuos-1-escena.png", "Demo 3D: vecinos reciben la alerta en el celular"),
-                 ("residuos-2-alertas.png", "Demo 3D: alertas de los vecinos y el camión recolector")]
-RESIDUOS_DEMO_ETIQUETA = "La idea · Demo 3D"
+RESIDUOS_DEMO = [("residuos-1-escena.png", "Simulación 3D: vecinos reciben la alerta en el celular"),
+                 ("residuos-2-alertas.png", "Simulación 3D: alertas de los vecinos y el camión recolector")]
+RESIDUOS_DEMO_ETIQUETA = "La idea · Simulación 3D"
 RESIDUOS_APP = [  # (fuente, número, título, 2 líneas, texto alternativo)
     ("limpieza-1-inicio.jpg", "01", "Buscá tu barrio",
      ["Elegís tu barrio y sector una vez", "y queda guardado en tu teléfono."],
@@ -48,8 +48,8 @@ RESIDUOS_APP = [  # (fuente, número, título, 2 líneas, texto alternativo)
      ["Horarios de barrido y recolección", "ordenados por hora para cada día."],
      "Vista Por día: horarios de barrido y recolección por día"),
 ]
-RESIDUOS_APP_ETIQUETA = "App real · Barrido y Recolección VM"
-RESIDUOS_APP_PIE = "Avisos push gratis por barrio · Funciona sin conexión"
+RESIDUOS_APP_ETIQUETA = "App · Barrido y Recolección VM"
+RESIDUOS_APP_PIE = "Avisos push por barrio · Funciona sin conexión"
 NAVY, YELLOW, CREAM = "#13233C", "#FDB813", "#FFF1C7"
 
 TEMA = {
@@ -286,7 +286,7 @@ def residuos():
     puntos = "".join(f'<circle class="dot" cx="{x0 + i * dx:.0f}" cy="548" r="6" fill="{YELLOW if i == 0 else "#ffffff"}" '
                      f'fill-opacity="{1 if i == 0 else .45}" style="animation:d{i} {total:.2f}s infinite"/>' for i in range(n))
     fondo_puntos = f'<rect x="{x0 - 20:.0f}" y="533" width="{(n - 1) * dx + 40}" height="30" rx="15" fill="{NAVY}" fill-opacity=".85"/>'
-    alt = "Gestión de residuos: de la demo 3D a la app real. " + " · ".join([d[1] for d in RESIDUOS_DEMO] + [d[4] for d in RESIDUOS_APP])
+    alt = "Barrido y Recolección VM: de la simulación 3D a la app. " + " · ".join([d[1] for d in RESIDUOS_DEMO] + [d[4] for d in RESIDUOS_APP])
     copia = grupos[0].replace("translate(0 0)", f"translate({n * W} 0)")
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{e(alt)}">
 <title>{e(alt)}</title>

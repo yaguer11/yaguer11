@@ -81,7 +81,7 @@ TARJETAS = [
          descripcion=["App web para registrar gastos y ahorros",
                       "y verlos en gráficos, con autenticación."],
          tecnologias=["React", "Supabase", "Tailwind", "Recharts"],
-         estados=["uso", "pub"], link="Ver demo"),
+         estados=["uso"], link="Ver demo"),
     dict(archivo="mas", icono="grid", titulo="Más proyectos", subtitulo="github.com/yaguer11",
          descripcion=["Compilador a x86-64, líneas de tiempo 3D,",
                       "concurrencia en Python y más proyectos."],
@@ -92,12 +92,12 @@ TARJETAS = [
 # Tarjeta con dos botones (cada botón es una imagen aparte con su propio link en el README)
 TARJETA_CON_BOTONES = dict(
     archivo="residuos", icono="leaf", titulo="Barrido y Recolección VM", subtitulo="Proyecto propio",
-    descripcion=["Demo 3D de alertas vecinales que llevó a la PWA",
-                 "real de Villa Mercedes: horarios de barrido y",
-                 "recolección por barrio, con avisos push gratis."],
+    descripcion=["Simulación 3D de alertas vecinales que llevó",
+                 "a la PWA real de Villa Mercedes: horarios de",
+                 "barrido y recolección por barrio, con avisos push."],
     tecnologias=["Three.js", "PWA", "Firebase Cloud Messaging", "Netlify Functions"],
     estados=["app", "demo"],
-    botones=[("demo", "cube", "Ver demo 3D"), ("app", "phone", "Ver app")],
+    botones=[("demo", "cube", "Ver simulación 3D"), ("app", "phone", "Ver app")],
 )
 
 # ---------------------------------------------------------------- tecnologías

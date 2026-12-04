@@ -35,12 +35,12 @@ Soy **Analista Universitario en Sistemas** y estoy terminando **Ingeniería en S
 
 <p>
 <a href="https://mi-economia-chi.vercel.app"><img src="assets/capturas/mieconomia-resumen.v1.png" alt="Mi Economía: resumen del mes" width="47%" align="right"></a>
-<a href="https://mi-economia-chi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mieconomia-dark.v2.svg"><img src="assets/card-mieconomia-light.v2.svg" alt="Mi Economía" width="47%" align="top"></picture></a>
+<a href="https://mi-economia-chi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mieconomia-dark.v3.svg"><img src="assets/card-mieconomia-light.v3.svg" alt="Mi Economía" width="47%" align="top"></picture></a>
 </p>
 
 <p>
-<a href="https://yaguer11.github.io/gestion-residuos/"><img align="right" src="assets/capturas/residuos-app-carrusel.v2.svg" alt="De la demo 3D a la app real: escena 3D, buscador de barrios, Mi barrio (barrido y recolección) y vista Por día" width="47%"></a>
-<a href="https://limpieza-vm.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-residuos-dark.v1.svg"><img src="assets/card-residuos-light.v1.svg" alt="Barrido y Recolección VM: demo 3D de alertas vecinales que lleva a la app PWA de barrido y recolección por barrio en Villa Mercedes" width="47%" align="top"></picture></a><br><a href="https://yaguer11.github.io/gestion-residuos/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-residuos-demo-dark.v2.svg"><img src="assets/card-residuos-demo-light.v2.svg" alt="Ver demo 3D" width="23.5%" align="top"></picture></a><a href="https://limpieza-vm.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-residuos-app-dark.v2.svg"><img src="assets/card-residuos-app-light.v2.svg" alt="Ver app" width="23.5%" align="top"></picture></a>
+<a href="https://yaguer11.github.io/gestion-residuos/"><img align="right" src="assets/capturas/residuos-app-carrusel.v4.svg" alt="De la simulación 3D a la app: escena 3D, buscador de barrios, Mi barrio (barrido y recolección) y vista Por día" width="47%"></a>
+<a href="https://limpieza-vm.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-residuos-dark.v2.svg"><img src="assets/card-residuos-light.v2.svg" alt="Barrido y Recolección VM: simulación 3D de alertas vecinales que lleva a la app PWA de barrido y recolección por barrio en Villa Mercedes" width="47%" align="top"></picture></a><br><a href="https://yaguer11.github.io/gestion-residuos/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-residuos-demo-dark.v3.svg"><img src="assets/card-residuos-demo-light.v3.svg" alt="Ver simulación 3D" width="23.5%" align="top"></picture></a><a href="https://limpieza-vm.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-residuos-app-dark.v2.svg"><img src="assets/card-residuos-app-light.v2.svg" alt="Ver app" width="23.5%" align="top"></picture></a>
 </p>
 
 <p align="center">

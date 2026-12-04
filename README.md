@@ -10,17 +10,17 @@ Soy **Analista Universitario en Sistemas** y estoy terminando **Ingeniería en S
 
 <p>
 <a href="https://simplebuy.com.ar"><img src="assets/capturas/simplebuy-carrusel.v2.svg" alt="SimpleBuy: portada, pedidos y diseño de la tienda" width="47%" align="right"></a>
-<a href="https://simplebuy.com.ar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-simplebuy-dark.v2.svg"><img src="assets/card-simplebuy-light.v2.svg" alt="SimpleBuy" width="47%" align="top"></picture></a>
+<a href="https://simplebuy.com.ar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-simplebuy-dark.v3.svg"><img src="assets/card-simplebuy-light.v3.svg" alt="SimpleBuy" width="47%" align="top"></picture></a>
 </p>
 
 <p>
 <img src="assets/capturas/club-inicio.v1.png" alt="Club Judicial: página de inicio" width="47%" align="right">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-club-dark.v2.svg"><img src="assets/card-club-light.v2.svg" alt="Club Judicial" width="47%" align="top"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-club-dark.v3.svg"><img src="assets/card-club-light.v3.svg" alt="Club Judicial" width="47%" align="top"></picture>
 </p>
 
 <p>
 <img src="assets/capturas/mamde-carrusel.v2.svg" alt="MAMDE: elegir agente e ingreso" width="47%" align="right">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mamde-dark.v2.svg"><img src="assets/card-mamde-light.v2.svg" alt="MAMDE · Agentes de IA" width="47%" align="top"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mamde-dark.v3.svg"><img src="assets/card-mamde-light.v3.svg" alt="MAMDE · Agentes de IA" width="47%" align="top"></picture>
 </p>
 
 <p>
@@ -39,8 +39,8 @@ Soy **Analista Universitario en Sistemas** y estoy terminando **Ingeniería en S
 </p>
 
 <p>
-<a href="https://yaguer11.github.io/gestion-residuos/"><img align="right" src="assets/capturas/residuos-app-carrusel.v4.svg" alt="De la simulación 3D a la app: escena 3D, buscador de barrios, Mi barrio (barrido y recolección) y vista Por día" width="47%"></a>
-<a href="https://limpieza-vm.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-residuos-dark.v2.svg"><img src="assets/card-residuos-light.v2.svg" alt="Barrido y Recolección VM: simulación 3D de alertas vecinales que lleva a la app PWA de barrido y recolección por barrio en Villa Mercedes" width="47%" align="top"></picture></a><br><a href="https://yaguer11.github.io/gestion-residuos/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-residuos-demo-dark.v3.svg"><img src="assets/card-residuos-demo-light.v3.svg" alt="Ver simulación 3D" width="23.5%" align="top"></picture></a><a href="https://limpieza-vm.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-residuos-app-dark.v2.svg"><img src="assets/card-residuos-app-light.v2.svg" alt="Ver app" width="23.5%" align="top"></picture></a>
+<a href="https://yaguer11.github.io/gestion-residuos/"><img align="right" src="assets/capturas/residuos-app-carrusel.v3.svg" alt="De la simulación 3D a la app: escena 3D, buscador de barrios, Mi barrio (barrido y recolección) y vista Por día" width="47%"></a>
+<a href="https://limpieza-vm.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-residuos-dark.v3.svg"><img src="assets/card-residuos-light.v3.svg" alt="Barrido y Recolección VM: simulación 3D de alertas vecinales que lleva a la app PWA de barrido y recolección por barrio en Villa Mercedes" width="47%" align="top"></picture></a><br><a href="https://yaguer11.github.io/gestion-residuos/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-residuos-demo-dark.v3.svg"><img src="assets/card-residuos-demo-light.v3.svg" alt="Ver simulación 3D" width="23.5%" align="top"></picture></a><a href="https://limpieza-vm.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-residuos-app-dark.v2.svg"><img src="assets/card-residuos-app-light.v2.svg" alt="Ver app" width="23.5%" align="top"></picture></a>
 </p>
 
 <p align="center">
@@ -65,5 +65,3 @@ Soy **Analista Universitario en Sistemas** y estoy terminando **Ingeniería en S
 </p>
 
 <p align="center">o escribime a <b>yaguer590@gmail.com</b></p>
-
-<p align="center"><sub>Los proyectos con código privado son de equipos o clientes, puedo mostrarlos y explicarlos en una entrevista.</sub></p>

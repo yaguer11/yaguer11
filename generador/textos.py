@@ -44,7 +44,7 @@ ESTADOS = {
     "inv": ("Investigación", "#d97706"),
     "priv": ("Código privado", None),
     "pub": ("Repositorio público", "#2563eb"),
-    "demo": ("Demo online", "#2563eb"),
+    "demo": ("Simulación 3D", "#2563eb"),
 }
 
 # ---------------------------------------------------------------- tarjetas de proyectos
@@ -52,17 +52,17 @@ ESTADOS = {
 # descripcion: 2 o 3 líneas (unos 48 caracteres por línea)
 # link: texto del link de abajo a la derecha, o None. El destino del link se define en el README.
 TARJETAS = [
-    dict(archivo="simplebuy", icono="cart", titulo="SimpleBuy", subtitulo="CompilingSL · equipo de 5",
+    dict(archivo="simplebuy", icono="cart", titulo="SimpleBuy", subtitulo="CompilingSL",
          descripcion=["Tiendas online y pedidos para comercios y",
                       "gastronomía, con una tienda por subdominio."],
          tecnologias=["React", "Node.js", "MongoDB", "MercadoPago", "AWS"],
          estados=["prod", "priv"], link="simplebuy.com.ar"),
-    dict(archivo="club", icono="landmark", titulo="Club Judicial", subtitulo="Práctica profesional · equipo de 5",
+    dict(archivo="club", icono="landmark", titulo="Club Judicial", subtitulo="Sistema de gestión",
          descripcion=["Gestión de socios: cuotas, deudas, pagos online,",
                       "alquileres de instalaciones y notificaciones."],
          tecnologias=["Node.js", "MySQL", "React", "Playwright"],
          estados=["prod", "priv"], link=None),
-    dict(archivo="mamde", icono="bot", titulo="MAMDE · Agentes de IA", subtitulo="Proyecto final · UNViMe",
+    dict(archivo="mamde", icono="bot", titulo="MAMDE · Agentes de IA", subtitulo="Proyecto UNViMe",
          descripcion=["Agentes que arman datasets desde SIU-Guaraní",
                       "y explican el riesgo de abandono en primer año."],
          tecnologias=["Python", "LangGraph", "LLM local", "RAG", "FastAPI"],
